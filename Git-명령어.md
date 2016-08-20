@@ -23,5 +23,7 @@ git pull origin 다른브랜치명
 ```
 git add .
 git commit -m "메시지"
+git pull
+( 충돌 시, 수동으로 작업 )
 git push origin 브랜치명
 ```
